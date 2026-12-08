@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Button
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="40dp"
+    android:layout_marginEnd="8dp"
+    android:insetTop="0dp"
+    android:insetBottom="0dp"
+    android:textAllCaps="false"
+    android:textColor="#2F3E2B"
+    app:backgroundTint="#FFFCF7"
+    app:cornerRadius="14dp" />
